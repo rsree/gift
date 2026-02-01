@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Valentine Gift 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Background hearts -->
+  <div class="hearts"></div>
+
+  <!-- PAGE 1 -->
+  <section class="page active" id="page1">
+    <div class="card">
+      <div class="emoji">🐻‍❄️💗</div>
+      <h3>HEY THAKKUDU😚</h3>
+      <h1>Nee nte ahno?? 🥺</h1>
+      <p class="sub">I made a small website just for you ✨</p>
+
+      <div class="btn-row">
+        <button class="btn yes" id="yesBtn">pinnalleh 💘</button>
+        <button class="btn no" id="noBtn">allenkilo 😭</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2 -->
+  <section class="page" id="page2">
+    <div class="card">
+      <div class="emoji">🧸💞</div>
+      <h1>URAPPANO? 😏</h1>
+      <p class="sub">Think again…</p>
+
+      <div class="btn-row">
+        <button class="btn yes" id="sureYesBtn">athe 😍</button>
+        <button class="btn no" id="sureNoBtn">alla 🙃</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 3 -->
+  <section class="page" id="page3">
+    <div class="card">
+      <div class="emoji">🎀💖</div>
+      <h1>Happy Valentine Day KUTTA! 💝</h1>
+      <p class="sub">I hope this makes you smile (chirikkeda patty)</p>
+
+      <button class="btn red" id="openGiftBtn">Thurann nokkeda thuthrukkanna 🎁</button>
+    </div>
+  </section>
+
+  <!-- PAGE 4 (Menu) -->
+  <section class="page" id="page4">
+    <div class="card">
+      <h1>Something for you 💌</h1>
+      <p class="sub">Choose one 👇</p>
+
+      <div class="grid">
+        <button class="box" id="giftBox">🎁<span>Solppam avam</span></button>
+        <button class="box" id="quizBox">📝<span>Qn</span></button>
+        <button class="box" id="photoBox">📸<span>Pics</span></button>
+        <button class="box" id="msgBox">💖<span>Vayich nokk</span></button>
+      </div>
+
+      <button class="btn small" id="backToLoveBtn">Back ⬅️</button>
+    </div>
+  </section>
+
+  <!-- PAGE 5 (Gift) -->
+  <section class="page" id="page5">
+    <div class="card">
+      <h1>Your Gift 🎁</h1>
+      <p class="sub">You are my shundrappan in the whole world 🌍💗</p>
+      <p class="loveText">
+        I don’t need a special day to love you, but today I wanted to do something like cringe.
+        Kurach cringe ahnu ennalum sahicho 😚✨
+      </p>
+
+      <button class="btn small" onclick="goToPage('page4')">Back ⬅️</button>
+    </div>
+  </section>
+
+  <!-- PAGE 6 (Quiz) -->
+  <section class="page" id="page6">
+    <div class="card">
+      <h1>Quiz for you 📝</h1>
+      <p class="sub">Correct answer paranjonam 😌💞</p>
+
+      <div class="quiz">
+        <label>Who is the cutest? 😳</label>
+        <select id="q1">
+          <option value="">Select</option>
+          <option value="you">You 😍</option>
+          <option value="me">Me 😌</option>
+          <option value="both">Both 😚</option>
+        </select>
+
+        <label>Eshtano? 💖</label>
+        <select id="q2">
+          <option value="">Select</option>
+          <option value="yes">Yes 🥹</option>
+          <option value="more">More than anything 😭</option>
+          <option value="forever">Forever ♾️</option>
+        </select>
+
+        <button class="btn red" id="submitQuiz">Submit 💌</button>
+        <p class="result" id="quizResult"></p>
+      </div>
+
+      <button class="btn small" onclick="goToPage('page4')">Back ⬅️</button>
+    </div>
+  </section>
+
+  <!-- PAGE 7 (Photos) -->
+  <section class="page" id="page7">
+    <div class="card">
+      <h1>DUPPATTAWALI 📸💗</h1>
+      <p class="sub">Click any photo 😭✨</p>
+
+      <div class="gallery10">
+        <div class="photoCard">
+          <img class="photoImg" src="images/1.jpg" alt="photo1">
+          <p class="caption"> Njanum neeyum raavum ambiliyum 🌝</p>
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/2.jpg" alt="photo2">
+          <p class="caption">Moodal manjum choodin kambiliyum 💗</p>
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/3.jpg" alt="photo3">
+          <p class="caption">Caril paadum paatin variyaake🥰</p>
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/4.jpg" alt="photo4">
+          <p class="caption">Njano thedum namme athilaake😊</p>
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/5.jpg" alt="photo5">
+          <p class="caption">Thottaavalli nee dupattawali 😚</p>
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/6.jpg" alt="photo6">
+          <p class="caption">Thottapaade ullake bholi bhali💞</p>
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/7.jpg" alt="photo7">
+          <p class="caption">Kaiyaake minni minni rang rangoli 😌 </p>
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/8.jpg" alt="photo8">
+          <p class="caption">Kannake pookkana poothiri diwalli 🌀</p>
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/9.jpg" alt="photo9">
+          <p class="caption"> Kannidanjuvoo athilulanjuvoo 😁</p>
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/10.jpg" alt="photo10">
+          <p class="caption">Chiri virinjuvoo athilalinjuvoo ♾️</p>  
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/11.jpg" alt="photo11">
+          <p class="caption">Raavuranganilla theere 💋</p>  
+        </div>
+
+        <div class="photoCard">
+          <img class="photoImg" src="images/12.jpg" alt="photo12">
+          <p class="caption">Mizhiyaake... Kanavaane... 🧿</p>  
+        </div>
+      </div>
+
+      <button class="btn small" onclick="goToPage('page4')">Back ⬅️</button>
+    </div>
+
+    <!-- Fullscreen Instagram Story Viewer -->
+<div class="viewer" id="viewer">
+
+  <!-- progress bar -->
+  <div class="storyProgress">
+    <div class="progressBar" id="progressBar"></div>
+  </div>
+
+  <!-- close -->
+  <button class="closeBtn" id="closeViewer">✖</button>
+
+  <!-- story box -->
+  <div class="storyBox">
+    <img id="viewerImg" src="" alt="bigPhoto">
+    <p class="storyCaption" id="viewerCaption"></p>
+
+    <!-- tap zones (like Instagram) -->
+    <div class="tapZone leftTap" id="leftTap"></div>
+    <div class="tapZone rightTap" id="rightTap"></div>
+  </div>
+
+</div>
+
+
+  <!-- PAGE 8 (Message) -->
+  <section class="page" id="page8">
+    <div class="card">
+      <h1>You are my forever 💞</h1>
+      <p class="sub">Enikkendhishanenn ariyo😁😁😁 (madhuram alla)</p>
+
+      <div class="finalMsg">
+        <p>
+          Annu crct timil njn gymmil vannillarnnenkil nee nth cheythene.
+          Ethream nishkalangayum,nalla manassum,vibum,saudharyavumulla kochine ninakk kittuarnno?💗<br/>
+          Ellam ninte bhagyam<br/><br/>
+          Happy Valentine’s Day, mwoneeee. 💝
+        </p>
+      </div>
+
+      <button class="btn red" onclick="goToPage('page4')">Go back 💌</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
